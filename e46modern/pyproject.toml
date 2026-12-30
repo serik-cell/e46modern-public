@@ -1,0 +1,38 @@
+[project]
+name = "e46modern"
+version = "0.0.1"
+requires-python = ">=3.13"
+dependencies = ["mcp==2.3.0"]
+# TODO: decide the project licence before distribution.
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+    "pytest-cov==7.1.0",
+    "ruff==0.17.7",
+    "pyright==1.1.414",
+    "pyserial==3.5",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "S"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = ["S101"]
+
+[tool.pyright]
+extraPaths = ["windows/tools"]
+include = ["src", "windows", "tests"]
+typeCheckingMode = "standard"
+pythonVersion = "3.13"
+venvPath = "."
+venv = ".venv"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-markers"
+pythonpath = ["src", "windows/tools"]

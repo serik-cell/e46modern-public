@@ -1,0 +1,30 @@
+kam	Kamaxelgivare	Kontrollera varvtal, oljetemperatur och matningsspänning vid feltillfället om de finns sparade. Om koden återkommer, be verkstaden kontrollera givarsignal, kontakt och kablage på rätt kamaxel.
+vev	Vevaxel	Jämför koden med eventuella startproblem och samtidiga varvtalsfel. Be verkstaden verifiera vevaxelsignalen och dess matning.
+magnet	VANOS-ventil	Kontrollera om feltexten avser ventilens elkrets eller en mekanisk avvikelse. Be verkstaden kontrollera kontakt och ledning till rätt ventil.
+vanos	Kamstyrning	Jämför faktisk kamvinkel med börvärdet på rätt sida vid samma varvtal och oljetemperatur. En enstaka vinkel visar inte hur snabbt regleringen svarar.
+bland	Bränsleblandning	Jämför additiv och multiplikativ anpassning för båda bankerna. Vid liknande avvikelser på båda, be verkstaden kontrollera insugets täthet, luftmätning och bränslematning.
+trim	Lambdatrim	Jämför bankerna och sparade sondvärden före katalysatorn. Be verkstaden bedöma insugsläckage, sondfunktion och eventuell relevans av BMW SI 11 01 03.
+sond	Lambdasonder	Identifiera sondens bank och placering före eller efter katalysatorn. Be om ett tidsförlopp från verkstaden. En enda spänning visar inte hur snabbt sonden växlar.
+varme	Sondvärme	Kontrollera om flera värmekretsar har kod samtidigt. Be verkstaden verifiera rätt värmekrets, kontakt och eventuell gemensam matning.
+kat	Katalysator	Jämför bankerna och kontrollera om även misständning, blandningsfel eller sondproblem har registrerats. Be om oberoende kontroll innan komponentbyte.
+miss	Misständning	Skilj en enskild cylinder från flera. Jämför registrerade varvtal och temperaturer med koder för tändning och insprutning. Be verkstaden kontrollera orsaken.
+tand	Tändning	Matcha cylindern mot eventuella misständningar. Be verkstaden kontrollera tändstift, tändspole och elmatning för berörd krets.
+sprid	Insprutning	Jämför cylinder och driftsförhållanden med misständningskoder. Be verkstaden kontrollera spridarens elkrets innan den bedömer flödet.
+luft	Luftmassa	Jämför varvtal, luftmassa och båda bankernas bränsleanpassning under liknande förhållanden. Be om kontroll av insugets täthet och luftmassemätningen.
+tom	Tomgång	Jämför avvikelsen med temperatur, luftmassa och bränsleanpassning. Be om kontroll av tomgångsventilen och insugets täthet om felet återkommer.
+disa	Insugsstyrning	Be verkstaden undersöka DISA-enhetens mekanik och tätning. Jämför med eventuella blandningskoder.
+gas	Gaspedal och gasspjäll	Be verkstaden jämföra pedalgivarnas signaler med spjälläget och kontrollera eventuell gemensam givarmatning.
+pedal	Pedalkontakter	Stäm av pedalernas läge vid mätningen mot brytarsignalerna i verkstadsrapporten. Kontrollera vilken kontakt som anges.
+temp	Temperaturer	Kontrollera när värdet sparades. Jämför kall motor med omgivningstemperaturen och skilj den från varm motor efter körning.
+kyl	Kylsystem	Jämför kylvätskan vid motorn och kylarens utlopp under samma uppvärmning. Be verkstaden kontrollera givare, termostat och fläkt utifrån koden.
+knack	Knackreglering	Jämför koden med driftsförhållanden och eventuell annan givarkod. Be om kontroll av givare och kablage. RON-faktorn kan inte identifiera bränslets oktantal.
+tryck	Tryckgivare	Kontrollera givarvariant och jämför absoluttrycket med lokalt lufttryck vid samma tillfälle.
+strom	Strömförsörjning	Jämför sparad spänning med övriga elfel vid tillfället. Be verkstaden kontrollera berörd matning, jordpunkt och relä om sådant finns.
+styr	Motorstyrning	Be om fullständig feltext med status och matningsspänning. Ett internt fel behöver bekräftas oberoende innan styrdonet bedöms.
+start	Startspärr	Stäm av med en separat identifieringsrapport från DME och EWS. En lagrad kod motiverar ingen omprogrammering i appen.
+nat	Kommunikation	Jämför tidsordningen i rapporter från flera styrdon och kontrollera vilken utrustning bilen faktiskt har. DME-loggen visar bara ena sidan av kommunikationen.
+ratt	Rattknappar	Kontrollera bilens utrustningsvariant och jämför med en separat rapport från berörda styrdon.
+sekundar	Sekundärluft	Kontrollera att systemet finns på bilen. Jämför kallstartens förhållanden mellan bankerna och be om kontroll av slangar, ventil och pump.
+tank	Tank och avluftning	Kontrollera utrustningsvariant, tanknivå och samtidig feltext. Be verkstaden särskilja nivågivare, avluftning och täthetsövervakning.
+spjall	Avgassystem	Kontrollera att bilen har avgasspjäll. Be verkstaden undersöka styrning och slangar utifrån den fullständiga feltexten.
+intern	Oklar beteckning	Referensen ger otillräcklig information. Bekräfta kodens betydelse i en oberoende MS43-rapport innan du drar någon slutsats om komponent eller bank.

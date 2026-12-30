@@ -1,0 +1,168 @@
+1	tand	Tändning på cylinder 2
+2	tand	Tändning på cylinder 4
+3	tand	Tändning på cylinder 6
+5	sprid	Spridare på cylinder 2
+6	sprid	Spridare på cylinder 1
+8	luft	Luftmassemätare (MAF)
+10	temp	Motorns kylvätsketemperatur
+11	temp	Temperatur vid kylarens utlopp
+12	temp	Orimligt hög kylvätsketemperatur
+13	temp	Orimligt värde vid kylarens utlopp
+14	temp	Insugsluftens temperatur
+15	temp	Orimlig tid sedan motorn stängdes av
+16	temp	Orimlig insugstemperatur
+17	temp	Orimlig kylvätsketemperatur
+18	kam	Givarsignal från avgaskamaxeln
+19	magnet	VANOS-magnetventil på avgassidan
+21	magnet	VANOS-magnetventil på insugssidan
+22	sprid	Spridare på cylinder 3
+23	sprid	Spridare på cylinder 6
+24	sprid	Spridare på cylinder 4
+25	varme	Sondvärme på bank 1
+27	tom	Stängningsspole i tomgångsventilen
+29	tand	Tändning på cylinder 1
+30	tand	Tändning på cylinder 3
+31	tand	Tändning på cylinder 5
+33	sprid	Spridare på cylinder 5
+35	sekundar	Relä för sekundärluftpump
+36	strom	Motorstyrningens huvudrelä
+37	strom	Fördröjd omkoppling av huvudrelä
+38	pedal	Kopplingskontakt
+39	pedal	Bromsljuskontaktens signaler stämmer inte överens
+42	ratt	Motstridiga signaler från rattknapparna
+43	ratt	Vippknapp på multifunktionsratten
+45	ratt	Växlingsbit från rattknapparna
+47	styr	Momentbegränsning i första säkerhetsnivån
+48	styr	Internt DME-test 1
+49	styr	Momentövervakning ERR_TQI_AV_MON
+50	styr	Momentövervakning ERR_TQI_N_MAX_MON
+51	styr	Momentövervakning ERR_TQI_N_MAX_NVMY_MON
+52	spjall	Avgasspjäll
+53	tom	Öppningsspole i tomgångsventilen
+55	varme	Sondvärme på bank 2
+56	tand	Mätmotstånd för tändström (ZSR)
+57	knack	Knackgivare 1
+58	styr	Internt DME-test 2
+59	knack	Knackgivare 2
+61	varme	Sondvärme efter katalysatorn på bank 2
+62	sekundar	Sekundärluftventil
+63	nat	Utetemperatur via CAN
+64	temp	Orimlig utetemperatur
+65	kam	Givarsignal från insugskamaxeln
+66	styr	Internt DME-test 4
+67	styr	Internt DME-test 5
+68	tank	Tankventil för avluftning
+69	strom	Bränslepumpens relä
+70	styr	Internt DME-test 6
+71	styr	Internt DME-test 7
+74	strom	Relä för AC-kompressor
+79	varme	Sondvärme efter katalysatorn på bank 1
+83	vev	Vevaxelgivare
+90	intern	Intern signal TEG_UP_1
+91	intern	Intern signal TEG_UP_2
+92	intern	Intern signal TEG_DOWN_1
+93	intern	Intern signal TEG_DOWN_2
+94	sekundar	Luftmassemätning i sekundärluftsystemet
+95	sekundar	Flödeshinder i sekundärluftventil eller slang
+96	sekundar	Sekundärluftpumpen är inaktiv
+97	sekundar	För litet sekundärluftflöde
+98	sekundar	För stort sekundärluftflöde
+99	sekundar	Sekundärluftventilen står öppen
+100	styr	Internt styrdonsfel
+103	vanos	Mekanisk VANOS-reglering på insugssidan
+104	vanos	Mekanisk VANOS-reglering på avgassidan
+105	vanos	Trög eller blockerad VANOS på insugssidan
+106	vanos	Trög eller blockerad VANOS på avgassidan
+109	styr	Utgångssteg i motorstyrningen
+110	gas	Gaspedalgivare 1
+111	gas	Gaspedalgivare 2
+112	gas	Spjällägesgivare 1
+113	gas	Spjällägesgivare 2
+114	gas	Orimlig signal från gaspedalen
+115	gas	Anpassning av gasspjällets läge
+117	gas	Förhållande mellan gaspedalens två signaler
+118	gas	Spjälläge och luftmassa avviker från varandra
+119	gas	Luftmassa och spjälläge avviker från varandra
+120	pedal	Orimlig kombination av gas och broms
+122	temp	Oljetemperaturgivare
+123	kyl	Värmeelement i den styrda termostaten
+124	disa	Variabelt insug (DISA)
+125	kyl	Elektrisk kylfläkt
+126	tank	Drivsteg för DMTL-ventil
+128	start	Överföringsfel mellan startspärr och DME
+129	nat	Uteblivet meddelande från SSG/SMG
+130	nat	Uteblivet CAN-meddelande ASC1
+131	nat	Uteblivet CAN-meddelande INSTR2
+132	nat	Uteblivet CAN-meddelande INSTR3
+133	nat	Uteblivet CAN-meddelande ASC3
+134	nat	Orimlig begäran från SSG/SMG
+135	gas	Gasspjällets startkontroll
+136	gas	Kontroll av gasspjäll vid start
+137	nat	Uteblivet CAN-meddelande från styrvinkelgivaren (LWS1)
+139	nat	Bränslenivå via CAN
+140	tank	Drivsteg för DMTL-pump
+141	tank	Orimlig bränslenivå
+142	tank	DMTL-modul för läckagediagnos
+143	tank	Tankens täthetsövervakning (DMTL)
+146	strom	Spänningsmatning till givare, krets 1
+147	strom	Spänningsmatning till givare, krets 2
+149	luft	Beräknad luftmassa (LM_HFM)
+150	sond	Spänning från sond 1 före katalysatorn
+151	sond	Spänning från sond 2 före katalysatorn
+152	sond	Spänning från sond 1 efter katalysatorn
+153	sond	Spänning från sond 2 efter katalysatorn
+160	gas	Gasspjällets lägesreglering, PI-summa
+161	gas	Kontroll av PI-summa för gasspjället
+162	gas	Regleravvikelse för gasspjällets läge
+168	kyl	Termostat registrerad som öppen
+186	sond	Beredskap hos lambdasond 1 under reglering
+187	sond	Beredskap hos lambdasond 2 under reglering
+188	varme	Värmekrets för sond 1 före katalysatorn
+189	varme	Värmekrets för sond 2 före katalysatorn
+190	varme	Värmekrets för sond 1 efter katalysatorn
+191	varme	Värmekrets för sond 2 efter katalysatorn
+196	tryck	Identifiering av tryckgivarvariant
+197	tryck	Givare för omgivningstryck
+198	kat	Katalysatorverkan vid uppvärmning på bank 1
+199	kat	Katalysatorverkan vid uppvärmning på bank 2
+202	bland	Lambdaregleringen når sin gräns på bank 1
+203	bland	Lambdaregleringen når sin gräns på bank 2
+204	tom	Tomgångsvarvtal avviker
+209	start	Kod från startspärren (EWS)
+210	tand	Tändströmsövervakning på fler än två cylindrar
+211	tom	Mekanisk avvikelse i tomgångsventilen
+214	nat	Orimlig hastighetssignal
+215	sond	Aktivitet hos sond 3 efter katalysatorn på bank 1
+216	sond	Aktivitet hos sond 4 efter katalysatorn på bank 2
+217	nat	Uteblivet CAN-meddelande EGS1
+219	nat	CAN-bussen har kopplats från (bus off)
+220	sond	Långsam sond efter katalysatorn på bank 1
+221	sond	Långsam sond efter katalysatorn på bank 2
+222	sond	Lambdaregleringen startade inte inom väntad tid
+223	sond	Omslagstid efter katalysatorn på bank 1
+224	sond	Omslagstid efter katalysatorn på bank 2
+225	intern	Omslagstid efter katalysatorn, oklar bank i källan
+226	sond	Lambdatrim efter katalysatorn på bank 2
+227	bland	Avvikande blandningsreglering på bank 1
+228	bland	Avvikande blandningsreglering på bank 2
+229	sond	Lambdaregleringens frekvens på bank 1
+230	sond	Lambdaregleringens frekvens på bank 2
+231	sond	Lambdasondens omslagstid på bank 1
+232	sond	Lambdasondens omslagstid på bank 2
+233	kat	Huvudkatalysatorns verkningsgrad på bank 1
+234	kat	Huvudkatalysatorns verkningsgrad på bank 2
+235	trim	Lambdatrim före katalysatorn på bank 1
+236	trim	Lambdatrim före katalysatorn på bank 2
+238	miss	Misständning på cylinder 1
+239	miss	Misständning på cylinder 2
+240	miss	Misständning på cylinder 3
+241	miss	Misständning på cylinder 4
+242	miss	Misständning på cylinder 5
+243	miss	Misständning på cylinder 6
+244	vev	Avvikande segmenttid för vevaxeln
+245	sekundar	Sekundärluft på bank 1
+246	sekundar	Sekundärluft på bank 2
+247	sekundar	Funktionskontroll av sekundärluftventilen
+248	sekundar	Avvikande sondsignal efter sekundärluft på bank 1
+249	sekundar	Avvikande sondsignal efter sekundärluft på bank 2
+250	tank	Funktionskontroll av tankventilationen

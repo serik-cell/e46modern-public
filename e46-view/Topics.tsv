@@ -1,0 +1,47 @@
+general	E46 330i	Overview	0
+supply	DME-spänning	Overview	0
+coolant	Kylvätska	Overview	0
+oil	Olja	Overview	0
+intake	Insugsluft	Overview	0
+identity	Identifiering	Readings	0
+motor	Motor	Readings	1
+software	Programvara	Readings	2
+assembly	Styrenhet	Readings	3
+faults	Lagrade fel	Readings	4
+shadow	Skuggminne	Readings	5
+snapshot	VANOS och bränsle	Readings	6
+idle	Tomgång	Readings	7
+oxygen	Lambdasonder	Readings	8
+ron	Knackreglering	Readings	9
+voltageLog	Spänningshistorik	History	0
+codesLog	Felkodshistorik	History	1
+temps	Motortemperaturer	History	2
+adaptations	Bränsleadaptioner	History	3
+cams	VANOS	History	4
+factor	RON-faktor	History	5
+attempts	Alla försök	History	6
+visit	Inför besöket	Workshop	0
+followup	Följ upp kod 18	Workshop	1
+shadowReview	Skuggminne på verkstad	Workshop	2
+zusb	Kontrollera ZUSB	Workshop	3
+service	Servicehistorik	Garage	0
+addService	Registrera service	Garage	1
+economy	95 eller 98	Garage	2
+journal	Tankjournal	Garage	3
+refill	Ny tankning	Garage	4
+reader	MS43-läsaren	Tools	0
+demo	Klemme15	Tools	1
+tuner	TunerPro RT	Tools	2
+flasher	MS4X Flasher	Tools	3
+inpa	INPA	Tools	4
+ediabas	EDIABAS	Tools	5
+tool32	Tool32	Tools	6
+ncs	NCS Expert	Tools	7
+winkfp	WinKFP	Tools	8
+rom	RomRaider	Tools	9
+gini	Dr Gini	Tools	10
+testCar	Avläsning vid bilen	Tests	0
+testLogs	Analysera sparade loggar	Tests	1
+motorReport	Motorrapport	Analysis	0
+engineData	Motorvärden	Analysis	1
+codebook	Felkodsbok	Analysis	2

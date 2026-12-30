@@ -1,0 +1,267 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="E46modern   /   BMW 330i   ·   1.11" Width="1160" Height="718" MinWidth="890" MinHeight="585" WindowStartupLocation="CenterScreen"
+ Background="#101317" Foreground="#F6F7F9" FontFamily="Segoe UI" FontSize="14" TextOptions.TextFormattingMode="Display" UseLayoutRounding="True">
+ <Window.Resources>
+  <!-- Small material palette. Every layer is drawn locally at the display DPI. -->
+  <LinearGradientBrush x:Key="Housing" StartPoint="0,0" EndPoint="0,1">
+   <GradientStop Color="#292D31"/><GradientStop Color="#202328" Offset=".24"/><GradientStop Color="#16191C" Offset="1"/>
+  </LinearGradientBrush>
+  <LinearGradientBrush x:Key="Rim" StartPoint=".34,0" EndPoint=".46,1">
+   <GradientStop Color="#69717A"/><GradientStop Color="#434A50" Offset=".18"/><GradientStop Color="#282C31" Offset=".67"/><GradientStop Color="#0B0D10" Offset=".994"/><GradientStop Color="#45494D" Offset="1"/>
+  </LinearGradientBrush>
+  <LinearGradientBrush x:Key="Trim" StartPoint="0,0" EndPoint="1,.04">
+   <GradientStop Color="#41484F"/><GradientStop Color="#CCD1D5" Offset=".16"/><GradientStop Color="#737D85" Offset=".32"/>
+   <GradientStop Color="#383F45" Offset=".56"/><GradientStop Color="#989FA6" Offset=".82"/><GradientStop Color="#525B63" Offset="1"/>
+  </LinearGradientBrush>
+  <LinearGradientBrush x:Key="Bar" StartPoint="0,0" EndPoint="0,1">
+   <GradientStop Color="#373C42"/><GradientStop Color="#252A2F" Offset=".48"/><GradientStop Color="#202429" Offset=".51"/><GradientStop Color="#181B1E" Offset="1"/>
+  </LinearGradientBrush>
+  <DrawingBrush x:Key="Brushed" Viewport="0,0,96,7" ViewportUnits="Absolute" TileMode="Tile" Stretch="Fill">
+   <DrawingBrush.Drawing>
+    <DrawingGroup>
+     <GeometryDrawing Brush="#0AFFFFFF" Geometry="M0,0 H96 V1 H0Z M13,3 H86 V4 H13Z M40,6 H96 V7 H40Z"/>
+     <GeometryDrawing Brush="#13000000" Geometry="M0,1 H60 V2 H0Z M0,4 H96 V5 H0Z"/>
+    </DrawingGroup>
+   </DrawingBrush.Drawing>
+  </DrawingBrush>
+  <LinearGradientBrush x:Key="Lens" StartPoint=".48,0" EndPoint=".52,1">
+   <GradientStop Color="#30343A"/><GradientStop Color="#1C2025" Offset=".411"/><GradientStop Color="#101317" Offset=".423"/><GradientStop Color="#0B0D10" Offset=".82"/><GradientStop Color="#14181B" Offset="1"/>
+  </LinearGradientBrush>
+  <LinearGradientBrush x:Key="LensEdge" StartPoint="0,0" EndPoint="0,1">
+   <GradientStop Color="#020305"/><GradientStop Color="#20262A" Offset=".55"/><GradientStop Color="#666C71" Offset="1"/>
+  </LinearGradientBrush>
+  <LinearGradientBrush x:Key="Switch" StartPoint="0,0" EndPoint="0,1">
+   <GradientStop Color="#373C42"/><GradientStop Color="#26292F" Offset=".46"/><GradientStop Color="#21252A" Offset=".52"/><GradientStop Color="#1B1E22" Offset="1"/>
+  </LinearGradientBrush>
+  <LinearGradientBrush x:Key="LitSwitch" StartPoint="0,0" EndPoint="0,1">
+   <GradientStop Color="#402D23"/><GradientStop Color="#221E1C" Offset=".66"/><GradientStop Color="#473023" Offset="1"/>
+  </LinearGradientBrush>
+  <LinearGradientBrush x:Key="Orange" StartPoint="0,0" EndPoint="0,1">
+   <GradientStop Color="#FFBC78"/><GradientStop Color="#FF9342" Offset=".49"/><GradientStop Color="#FC802E" Offset=".51"/><GradientStop Color="#EB6A20" Offset="1"/>
+  </LinearGradientBrush>
+  <LinearGradientBrush x:Key="Lettering" StartPoint="0,0" EndPoint="0,1">
+   <GradientStop Color="#FFFFFF"/><GradientStop Color="#F3F4F6" Offset=".53"/><GradientStop Color="#BBC2CA" Offset="1"/>
+  </LinearGradientBrush>
+  <Style TargetType="Button">
+   <Setter Property="Background" Value="{StaticResource Switch}"/><Setter Property="Foreground" Value="#F3F5F7"/>
+   <Setter Property="FontWeight" Value="SemiBold"/><Setter Property="Padding" Value="12,8"/>
+   <Setter Property="Cursor" Value="Hand"/><Setter Property="HorizontalContentAlignment" Value="Center"/>
+   <Setter Property="BorderBrush" Value="#15181B"/><Setter Property="BorderThickness" Value="1"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button">
+    <Grid>
+     <Border x:Name="box" Background="{TemplateBinding Background}" CornerRadius="5" BorderThickness="{TemplateBinding BorderThickness}" BorderBrush="{TemplateBinding BorderBrush}" Padding="{TemplateBinding Padding}">
+      <ContentPresenter x:Name="label" VerticalAlignment="Center" HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"/>
+     </Border>
+     <Border x:Name="shine" Margin="2,1,2,0" BorderBrush="#2DFFFFFF" BorderThickness="0,1,0,0" CornerRadius="4" IsHitTestVisible="False"/>
+     <Border x:Name="halo" CornerRadius="5" Opacity="0" Background="#16FFFFFF" IsHitTestVisible="False"/>
+     <Border x:Name="focus" CornerRadius="5" BorderThickness="2" BorderBrush="Transparent" IsHitTestVisible="False"/>
+    </Grid>
+    <ControlTemplate.Triggers>
+     <Trigger Property="IsMouseOver" Value="True">
+      <Setter TargetName="box" Property="BorderBrush" Value="#EF8543"/>
+      <Setter TargetName="halo" Property="Opacity" Value="1"/>
+     </Trigger>
+     <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="focus" Property="BorderBrush" Value="#FFE4C5"/></Trigger>
+     <Trigger Property="IsPressed" Value="True"><Setter TargetName="box" Property="Opacity" Value=".68"/><Setter TargetName="label" Property="RenderTransform"><Setter.Value><TranslateTransform Y="1"/></Setter.Value></Setter></Trigger>
+     <Trigger Property="BorderThickness" Value="0"><Setter TargetName="shine" Property="Visibility" Value="Collapsed"/></Trigger>
+     <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value=".45"/></Trigger>
+    </ControlTemplate.Triggers>
+   </ControlTemplate></Setter.Value></Setter>
+  </Style>
+  <Style x:Key="Nav" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+   <Setter Property="BorderThickness" Value="0,0,0,2"/><Setter Property="Padding" Value="8,9"/>
+   <Setter Property="Background" Value="Transparent"/><Setter Property="BorderBrush" Value="Transparent"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button">
+    <Border x:Name="nav" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" Padding="{TemplateBinding Padding}">
+     <ContentPresenter VerticalAlignment="Center"/>
+    </Border>
+    <ControlTemplate.Triggers>
+     <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="nav" Property="Background" Value="#25FFFFFF"/></Trigger>
+     <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="nav" Property="BorderBrush" Value="#FFE4C5"/></Trigger>
+     <Trigger Property="IsPressed" Value="True"><Setter TargetName="nav" Property="Opacity" Value=".68"/></Trigger>
+    </ControlTemplate.Triggers>
+   </ControlTemplate></Setter.Value></Setter>
+  </Style>
+  <Style x:Key="panel" TargetType="Border">
+   <Setter Property="Background" Value="{StaticResource Housing}"/><Setter Property="BorderBrush" Value="{StaticResource Rim}"/>
+   <Setter Property="BorderThickness" Value="1"/><Setter Property="CornerRadius" Value="8"/>
+  </Style>
+  <Style x:Key="meter" TargetType="Border" BasedOn="{StaticResource panel}">
+   <Setter Property="Background" Value="{StaticResource Lens}"/><Setter Property="BorderBrush" Value="{StaticResource LensEdge}"/>
+   <Setter Property="BorderThickness" Value="2,2,1,1"/><Setter Property="CornerRadius" Value="6"/>
+  </Style>
+ </Window.Resources>
+ <Grid Background="#121417">
+  <Grid.RowDefinitions><RowDefinition Height="62"/><RowDefinition/><RowDefinition Height="49"/></Grid.RowDefinitions>
+  <Rectangle Grid.Row="1" Name="Grain" IsHitTestVisible="False"/>
+  <Grid Background="{StaticResource Bar}">
+   <Rectangle Fill="{StaticResource Brushed}" Opacity=".6" IsHitTestVisible="False"/>
+   <Rectangle Name="DashTrim" VerticalAlignment="Bottom" Height="3" Fill="{StaticResource Trim}"/>
+   <DockPanel LastChildFill="False" Margin="24,0,24,3">
+    <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="0,0,23,0">
+     <Path Fill="{StaticResource Orange}" Data="M0,20 L8,0 H14 L6,20Z M10,20 L18,0 H24 L16,20Z" VerticalAlignment="Center" Margin="0,0,9,0"/>
+     <TextBlock Name="Brand" FontSize="23" FontFamily="Bahnschrift, Segoe UI" FontWeight="SemiBold" Foreground="{StaticResource Lettering}">E46<Run FontWeight="Normal" Foreground="#C5C9CD">modern</Run></TextBlock>
+    </StackPanel>
+    <Button Name="Reload" DockPanel.Dock="Right" VerticalAlignment="Center" ToolTip="Hämta sparade värden från datorn (F5)" AutomationProperties.Name="Läs om loggar" Padding="12,7">
+     <StackPanel Orientation="Horizontal">
+      <Path Stroke="#D4D9DD" StrokeThickness="1.6" Data="M14,6 A6.5,6.5 0 1 0 14,10 M14,1 L14,6 9,6" Width="16" Height="16" VerticalAlignment="Center"/>
+      <TextBlock Text="Läs om loggar" Margin="8,0,0,0"/>
+     </StackPanel>
+    </Button>
+    <StackPanel Name="NavBar" Orientation="Horizontal">
+     <Button Name="Overview" Style="{StaticResource Nav}" Content="Översikt"/>
+     <Button Name="Tests" Style="{StaticResource Nav}" Content="Tester"/>
+     <Button Name="Analysis" Style="{StaticResource Nav}" Content="Analys"/>
+     <Button Name="Readings" Style="{StaticResource Nav}" Content="Avläsningar"/>
+     <Button Name="History" Style="{StaticResource Nav}" Content="Historik"/>
+     <Button Name="Workshop" Style="{StaticResource Nav}" Content="Verkstad"/>
+     <Button Name="Garage" Style="{StaticResource Nav}" Content="Garage"/>
+     <Button Name="Tools" Style="{StaticResource Nav}" Content="Verktyg"/>
+    </StackPanel>
+   </DockPanel>
+  </Grid>
+  <Grid Name="WorkArea" Grid.Row="1" Margin="24,12,24,12" Background="Transparent">
+   <Viewbox Name="Summary" Stretch="Uniform" VerticalAlignment="Center">
+    <Grid Name="OverviewGrid" Width="1080" Height="534">
+     <Grid.RowDefinitions><RowDefinition Height="204"/><RowDefinition Height="43"/><RowDefinition Height="104"/><RowDefinition Height="183"/></Grid.RowDefinitions>
+     <Border Name="Showroom" Style="{StaticResource panel}">
+      <Grid ClipToBounds="True">
+       <Border CornerRadius="7">
+        <Border.Background>
+         <RadialGradientBrush Center=".69,.45" GradientOrigin=".69,.45" RadiusX=".55" RadiusY=".83">
+          <GradientStop Color="#64727F"/><GradientStop Color="#343E48" Offset=".44"/><GradientStop Color="#1C2126" Offset=".76"/><GradientStop Color="#191C20" Offset="1"/>
+         </RadialGradientBrush>
+        </Border.Background>
+       </Border>
+       <Rectangle Name="StudioGrain" IsHitTestVisible="False" Opacity=".32"/>
+       <Border Height="46" VerticalAlignment="Bottom" CornerRadius="0,0,7,7">
+        <Border.Background>
+         <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+          <GradientStop Color="#33788796"/><GradientStop Color="#57384048" Offset=".21"/><GradientStop Color="#AC101214" Offset="1"/>
+         </LinearGradientBrush>
+        </Border.Background>
+       </Border>
+       <Border CornerRadius="7">
+        <Border.Background>
+         <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+          <GradientStop Color="#FA191D21"/><GradientStop Color="#F61A1E22" Offset=".24"/><GradientStop Color="#00161C21" Offset=".55"/>
+         </LinearGradientBrush>
+        </Border.Background>
+       </Border>
+       <Grid Name="Identity" VerticalAlignment="Center" HorizontalAlignment="Left" Margin="26,0,0,0">
+        <StackPanel>
+         <StackPanel Orientation="Horizontal">
+          <Rectangle Width="21" Height="2" Fill="#FF772C" Margin="0,0,9,0"/>
+          <TextBlock Foreground="#FFAB68" FontSize="13" FontFamily="Bahnschrift, Segoe UI" FontWeight="SemiBold" Text="E46    /    SEDAN    /    MS43" VerticalAlignment="Center"/>
+          <Button Name="PaintChoice" AutomationProperties.Name="Välj lackfärg" Padding="5,4" Margin="14,0,0,0">
+           <StackPanel Orientation="Horizontal">
+            <Border Name="PaintSwatch" CornerRadius="2" Width="24" Height="11" BorderThickness="1" BorderBrush="#80FFFFFF"/>
+            <Path Stroke="#E5E8EA" StrokeThickness="1.5" Data="M0,0 L4,4 8,0" VerticalAlignment="Center" Margin="6,0,1,0"/>
+           </StackPanel>
+          </Button>
+         </StackPanel>
+         <TextBlock Text="BMW 330i" FontFamily="Bahnschrift, Segoe UI" FontSize="54" FontWeight="SemiBold" Foreground="{StaticResource Lettering}" Margin="-2,6,0,3"/>
+         <TextBlock Name="Spec" FontSize="16" Foreground="#D8DBDE" Text="M54B30    ·    5-växlad manuell    ·    Siemens MS43"/>
+         <TextBlock Name="Contact" Margin="0,17,0,0" Foreground="#B4BCC4" FontSize="13"/>
+        </StackPanel>
+       </Grid>
+       <Viewbox HorizontalAlignment="Right" Width="623" Height="196" Margin="0,0,19,0" Name="Car"/>
+       <Border VerticalAlignment="Top" BorderThickness="0,1,0,0" BorderBrush="#32FFFFFF" Height="14" CornerRadius="7" IsHitTestVisible="False"/>
+      </Grid>
+     </Border>
+     <DockPanel Grid.Row="1" VerticalAlignment="Center" Margin="1,3,1,0">
+      <TextBlock Text="Motorkontroll" FontSize="18" FontFamily="Bahnschrift, Segoe UI" FontWeight="SemiBold"/>
+      <TextBlock Name="When" DockPanel.Dock="Right" TextAlignment="Right" FontSize="14" Foreground="#C7CDD4" VerticalAlignment="Center"/>
+      <Rectangle Height="1" Fill="#3A4147" Margin="15,1,15,0"/>
+     </DockPanel>
+     <UniformGrid Name="Metrics" Grid.Row="2" Columns="4" Margin="-6,0"/>
+     <Grid Name="LowerRow" Grid.Row="3" Margin="-6,12, -6,0">
+      <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions>
+      <Border Name="FaultBox" Style="{StaticResource panel}" Margin="6,0" Padding="19,13">
+       <StackPanel>
+        <DockPanel>
+         <Button Name="SeeFaults" DockPanel.Dock="Right" Background="Transparent" BorderThickness="0" Content="Visa detaljer   →" Padding="6,2" Foreground="#FFAB68"/>
+         <TextBlock Text="Felminne" FontSize="19" FontFamily="Bahnschrift, Segoe UI" FontWeight="SemiBold" VerticalAlignment="Center"/>
+        </DockPanel>
+        <Rectangle Height="1" Fill="#33FFFFFF" Margin="0,6,0,0"/>
+        <TextBlock Name="Stored" TextWrapping="Wrap" FontSize="16" FontWeight="SemiBold" Margin="0,8,0,4" TextTrimming="CharacterEllipsis"/>
+        <TextBlock Name="FaultNote" TextWrapping="Wrap" Foreground="#C4CAD0"/>
+        <TextBlock Name="Shadow" TextWrapping="Wrap" Margin="0,9,0,0" Foreground="#DCE1E6"/>
+       </StackPanel>
+      </Border>
+      <Border Name="SoftwareBox" Grid.Column="1" Style="{StaticResource panel}" Margin="6,0" Padding="19,13">
+       <StackPanel Name="Software"/>
+      </Border>
+     </Grid>
+    </Grid>
+   </Viewbox>
+   <Grid Name="Details" Visibility="Collapsed">
+    <Grid.ColumnDefinitions><ColumnDefinition Name="MenuWidth" Width="265"/><ColumnDefinition/></Grid.ColumnDefinitions>
+    <ScrollViewer VerticalScrollBarVisibility="Auto" Margin="0,0,15,0"><StackPanel Name="Choices" Margin="0,4,8,4"/></ScrollViewer>
+    <Border Name="DetailBox" Grid.Column="1" Style="{StaticResource panel}" Padding="26,20">
+     <ScrollViewer Name="DetailScroll" VerticalScrollBarVisibility="Auto"><StackPanel Name="ContentPanel" Margin="0,0,12,0"/></ScrollViewer>
+    </Border>
+   </Grid>
+   <Canvas Name="Pins" ClipToBounds="True"/>
+  </Grid>
+  <Border Name="ChatPane" Grid.Row="1" Style="{StaticResource panel}" Visibility="Collapsed" HorizontalAlignment="Right" Width="560" Margin="0,10,12,8" Padding="7">
+   <DockPanel>
+    <WrapPanel DockPanel.Dock="Top" Margin="0,0,0,6">
+     <Button Name="CliTab" Content="Codex" Padding="7,5" ToolTip="Codex CLI i Ubuntu"/>
+     <Button Name="ClaudeTab" Content="Claude" Padding="7,5" Margin="4,0,0,0" ToolTip="Claude Code i Ubuntu"/>
+     <Button Name="ShellTab" Content="Bash" Padding="7,5" Margin="4,0" ToolTip="Interaktivt skal i Ubuntu"/>
+     <Button Name="NotesTab" Content="Anteckna" ToolTip="Lokala anteckningar" Padding="7,5"/>
+     <Button Name="Paste" Content="Klistra in" Padding="8,5" Margin="4,0,0,0" Background="{StaticResource LitSwitch}" Foreground="#FFB16B" ToolTip="Klistra in text eller en bild i Codex eller Claude. Kontrollera innehållet innan du skickar. Bash tar en textrad."/>
+     <Button Name="MaximizePane" Content="Bredda" Margin="4,0" Padding="8,5"/>
+     <Button Name="HideChat" Content="×" ToolTip="Dölj panelen och behåll sessionerna" FontSize="18" Padding="9,1"/>
+    </WrapPanel>
+    <DockPanel DockPanel.Dock="Top" Margin="0,0,0,6" Name="PointBar">
+     <Button Name="Point" Content="Peka" Background="{StaticResource LitSwitch}" Foreground="#FFB16B" Padding="9,4" Margin="0,0,5,0"/>
+     <Button Name="CopyTopic" DockPanel.Dock="Right" Content="Kopiera rubrik" Padding="8,4" FontSize="12" ToolTip="Kopiera endast rubriken till urklipp. Klistra in själv i terminalen."/>
+     <TextBlock Name="Topic" Foreground="#FFB16B" VerticalAlignment="Center" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" Margin="3,0"/>
+    </DockPanel>
+    <DockPanel DockPanel.Dock="Bottom" Name="InputBar" Margin="0,6,0,0" Visibility="Collapsed">
+     <Button Name="FocusKey" Content="Fokusera" Width="85" Padding="6,5" Foreground="#FFB16B" ToolTip="Skriv direkt i terminalen (F6)"/>
+     <Button Name="FontChoice" Content="Aa" Margin="4,0,0,0" Padding="8,4" AutomationProperties.Name="Typsnitt och storlek för terminalerna" ToolTip="Typsnitt och storlek för terminalerna"/>
+     <Button Name="InsertText" DockPanel.Dock="Right" Content="Infoga" Padding="11,5" ToolTip="Infoga utkastet utan att skicka Enter" IsEnabled="False"/>
+     <Grid Margin="6,0">
+      <TextBox Name="TypeHere" AutomationProperties.Name="Text till vald terminal" ToolTip="Skriv ett utkast och välj Infoga. Tryck sedan Enter i terminalen." FontSize="14" TextWrapping="Wrap" AcceptsReturn="True" MaxHeight="90" VerticalScrollBarVisibility="Auto" MaxLength="7000" Padding="7,5" Background="#101317" BorderBrush="#536170" Foreground="#F6F7F9" CaretBrush="White" IsUndoEnabled="False"/>
+      <TextBlock Name="TypeHint" Text="Skriv ett utkast här" Margin="9,0" VerticalAlignment="Center" Foreground="#AEB7C0" IsHitTestVisible="False" TextTrimming="CharacterEllipsis"/>
+     </Grid>
+    </DockPanel>
+    <TextBlock DockPanel.Dock="Bottom" Name="ChatStatus" Foreground="#FFB16B" TextWrapping="Wrap" FontSize="12"/>
+    <Grid>
+     <Grid Name="TerminalSlot" Background="Black"/>
+     <StackPanel Name="ConsoleMessage" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="16">
+      <TextBlock Name="ConsoleText" TextWrapping="Wrap" Foreground="#D3DAE0" TextAlignment="Center"/>
+      <Button Name="FreshCodex" Margin="0,14,0,0" Content="Starta ny Codex-session" ToolTip="Öppna en ny tråd den här gången. Den sparade länken finns kvar." HorizontalAlignment="Center" Visibility="Collapsed"/>
+      <Button Name="StartTerminal" Margin="0,8" Content="Starta igen" HorizontalAlignment="Center" Visibility="Collapsed"/>
+     </StackPanel>
+     <DockPanel Name="NotesPanel" Visibility="Collapsed" Background="Transparent" Margin="6">
+      <StackPanel DockPanel.Dock="Bottom">
+       <TextBox Name="Draft" AutomationProperties.Name="Lokal anteckning" TextWrapping="Wrap" AcceptsReturn="True" Height="66" VerticalScrollBarVisibility="Auto" MaxLength="1400" Background="#101317" Foreground="#F6F7F9" CaretBrush="White" BorderBrush="#536170" Padding="8,6" IsUndoEnabled="False"/>
+       <DockPanel Margin="0,8">
+        <Button Name="ClearChat" DockPanel.Dock="Right" Content="Rensa" Margin="6,0,0,0" Padding="12,7"/>
+        <Button Name="Note" Content="Anteckna lokalt" Padding="6,7" Background="{StaticResource Orange}" Foreground="#15191E"/>
+       </DockPanel>
+       <TextBlock FontSize="12" Foreground="#B2BDC8" TextWrapping="Wrap" Text="Anteckningar finns bara här tills du rensar eller stänger appen."/>
+      </StackPanel>
+      <ScrollViewer Name="ChatScroll" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+       <StackPanel Name="Thread" Margin="0,0,5,0">
+        <TextBlock Name="Welcome" TextWrapping="Wrap" Margin="0,12,4,10" Foreground="#CCD4DE" LineHeight="21" Text="Välj Peka och klicka på ett kort. Här kan du lämna en lokal anteckning vid markeringen."/>
+       </StackPanel>
+      </ScrollViewer>
+     </DockPanel>
+    </Grid>
+   </DockPanel>
+  </Border>
+  <Border Grid.Row="2" Background="{StaticResource Bar}" BorderBrush="{StaticResource Trim}" BorderThickness="0,1,0,0" Padding="24,0">
+   <DockPanel>
+    <Button Name="ChatToggle" DockPanel.Dock="Right" Content="&gt;_   WSL" Background="{StaticResource LitSwitch}" Foreground="#FFB16B" Margin="10,0,0,0" VerticalAlignment="Center" Padding="16,6"/>
+    <Button Name="Export" DockPanel.Dock="Right" Content="Spara CSV" ToolTip="Spara senaste försöket per läge sedan senaste identifiering" Background="{StaticResource Orange}" Foreground="#15191E" VerticalAlignment="Center" Padding="16,6"/>
+    <Button Name="Reports" DockPanel.Dock="Right" Content="Rapportmapp" VerticalAlignment="Center" Margin="0,0,10,0" Padding="15,6"/>
+    <TextBlock Name="Status" VerticalAlignment="Center" Foreground="#BDC5CE" TextWrapping="Wrap" Margin="0,0,12,0"/>
+   </DockPanel>
+  </Border>
+ </Grid>
+</Window>

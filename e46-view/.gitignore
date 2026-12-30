@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+*.csv
+*.json
+*.png
+tools.txt
+
+*.fill
+codex-path.txt
+project-path.txt
+claude-path.txt
