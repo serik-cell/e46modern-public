@@ -1,5 +1,9 @@
 # E46modern
 
+**macOS och BMW 320i** · Börja med [HANDOVER.md för din agent](HANDOVER.md).
+Där finns ett första test utan bil och en plan för Mac-portningen.
+Windows-installationen nedan gäller en annan konfiguration.
+
 Svensk Windows-dashboard för E46 330i med Siemens MS43. Projektet innehåller
 [dashboarden 1.11](e46-view/README.md) och den [experimentella läsaren 0.4.2](e46modern/docs/vehicle/ms43-reader.md).
 Den här fristående kopian har inga medföljande bilsessioner.
